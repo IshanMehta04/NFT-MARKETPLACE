@@ -21,7 +21,7 @@ A decentralized NFT marketplace built with React, enabling users to mint, view, 
 - **Frontend:** React, Tailwind CSS
 - **Blockchain:** Ethereum, Tezos
 - **File Storage:** IPFS
-- **Libraries & Tools:** Web3.js, Taquito, Axios
+- **Libraries & Tools:** ethers.js, Taquito, Axios
 
 ---
 
@@ -54,8 +54,8 @@ nft-marketplace/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/nft-marketplace.git
-cd nft-marketplace
+git clone https://github.com/IshanMehta04/NFT-MARKETPLACE.git
+cd NFT-MARKETPLACE
 ```
 
 ### 2. Install dependencies
